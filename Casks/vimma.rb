@@ -1,6 +1,6 @@
 cask "vimma" do
-  version "0.1.22"
-  sha256 "557d15cfffd0bb1dd99258f6c8a2dfff166ca5491cdd3cb86137800008b49487"
+  version "0.1.24"
+  sha256 "5b42df99baad7e95378ce8dc49e78b24e685165e3bd4e9fcebd1b66a82274b17"
 
   url "https://github.com/vimma-browser/vimma/releases/download/v#{version}/vimma-#{version}-macos-aarch64.dmg"
   name "Vimma"
