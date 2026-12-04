@@ -1,6 +1,6 @@
 cask "vimma" do
-  version "0.1.26"
-  sha256 "97afb54ddd7e8cb24c4835c92b0c38bb8420c1b2f3e528d8f3d3f33730fe00a8"
+  version "0.1.27"
+  sha256 "1fe0b5ba5993f4f0a708f9b46cd2ad7845e94604822cdb404f7b895132abb346"
 
   url "https://github.com/vimma-browser/vimma/releases/download/v#{version}/vimma-#{version}-macos-aarch64.dmg"
   name "Vimma"
@@ -18,6 +18,7 @@ cask "vimma" do
   app "Vimma.app"
   binary "#{appdir}/Vimma.app/Contents/MacOS/vimma"
   binary "#{appdir}/Vimma.app/Contents/MacOS/vimma-ctl"
+  binary "#{appdir}/Vimma.app/Contents/Resources/vimma-open"
 
   uninstall quit: "dev.vimma.browser"
 
